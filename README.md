@@ -1,5 +1,7 @@
 # seodata.dev MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-seodata-dev-mcp-server-46a5a778/badge.svg)](https://www.tensorblock.co/mcp/servers/github-seodata-dev-mcp-server-46a5a778)
+
 Keyword search volume, CPC, competition and similar keywords for AI assistants,
 in 50+ countries. A remote MCP server: nothing to install, and it works without
 an account.
